@@ -2,3 +2,4 @@
 * [Accessing a Minicloud machine using PuTTY](https://github.com/Unicamp-OpenPower/minicloud/wiki/Accessing-a-Minicloud-machine-using-PuTTY)
 * [How to recover access to a Minicloud instance](https://github.com/Unicamp-OpenPower/minicloud/wiki/How-to-recover-access-to-a-Minicloud-instance)
 * [Adding images to Minicloud](https://github.com/Unicamp-OpenPower/minicloud/wiki/Adding-images-to-Minicloud)
+* [Terms of Service and Privacy Policy](https://github.com/Unicamp-OpenPower/minicloud/wiki/Terms-of-Service-and-Privacy-Policy)

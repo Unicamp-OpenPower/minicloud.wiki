@@ -1,0 +1,2 @@
+* [Getting Started with Minicloud](https://github.com/Unicamp-OpenPower/minicloud/wiki/Getting-Started-with-Minicloud)
+* [Accessing a Minicloud machine using PuTTY](https://github.com/Unicamp-OpenPower/minicloud/wiki/Accessing-a-Minicloud-machine-using-PuTTY)

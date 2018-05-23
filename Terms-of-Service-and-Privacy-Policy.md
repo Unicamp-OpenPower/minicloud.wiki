@@ -1,5 +1,3 @@
-*Posted on May 21st, 2018*
-
 *Effective from May 25th, 2018*
 
 # Terms of Service
@@ -18,9 +16,17 @@ You agree to comply with any applicable laws and policies from the University of
 
 You shall not interfere or attempt to interfere with the proper working of the Services; breach or otherwise circumvent any security or authentication measures we may use to prevent or restrict access to the Services.
 
+You agree to not get or pursue any direct financial benefit from your usage of our Services, including but not limited to cryptocurrency mining.
+
+## Your Content
+
+We will not access or use your Content except as necessary to maintain or provide our Services, enforce these Terms of Service, comply with any laws, governmental request or with your authorization.
+
+You retain ownership of any intellectual property rights that you hold in the content you store in our services.
+
 ## Warranty Disclaimer
 
-THE SERVICES AND CONTENT ARE PROVIDED "AS IS", AND WITHOUT WARRANTY OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT OR ANY KIND.
+THE SERVICES AND CONTENT ARE PROVIDED "AS IS", AND WITHOUT WARRANTY OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT OR ANY KIND. WE DO NOT WARRANT THAT YOUR USE OF THE SERVICES WILL BE SECURE, UNINTERRUPTED OR ERROR-FREE. THE SERVICES ARE NOT DESIGNED OR INTENDED FOR PRODUCTION ACTIVITIES.
 
 ## Limitation of Liability
 
@@ -38,15 +44,15 @@ We may change these terms from time to time to better reflect changes to the law
 
 # Privacy Policy
 
-This Privacy Policy describes how we collect, use, and share information. Please read it carefully.
+This Privacy Policy describes how we collect, use, and share information. Please read it carefully. 
+
+This Privacy Policy only applies to the information collected in respect of your account and does not apply to the content that you store on our Services. We will not access, disclose or use your content, except as stated in our Terms of Service.
 
 ## Information Collected by Us at Minicloud
 
 *Accounts:* Information you provide us when you sign up for our Services, like your name, email address, and purpose of use.
 
 *Cookies and Access Information:* We automatically log information when you interact with us, such as IP address.
-
-*Services:* The data you send, create, and store while using our Services.
 
 *Usage:* System-level metrics such as memory and storage usage and network traffic information.
 
@@ -59,7 +65,7 @@ We use the collected information to:
 * Find and prevent fraud; and
 * Enforce our terms of service.
  
-We will not use your data for any purposes unrelated to our Services, like selling it to advertisers
+We will not use your data for any purposes unrelated to our Services, like selling it to advertisers.
 
 ## How We Share Information
 
@@ -69,8 +75,7 @@ Your Account information with IBM and University of Campinas to understand how y
 
 With third-party partners providing services for us.
 
-We may disclose any of your information for legal reasons or with your consent.
-
+We may disclose any of your information if necessary to comply with any laws, governmental request or with your consent.
 
 ## Modifications to This Policy
 

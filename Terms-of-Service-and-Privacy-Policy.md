@@ -20,7 +20,7 @@ You agree to not get or pursue any direct financial benefit from your usage of o
 
 ## Your Content
 
-We will not access or use your Content except as necessary to maintain or provide our Services, enforce these Terms of Service, comply with any laws, governmental request or with your authorization.
+We will not access, disclose or use your Content except as necessary to maintain or provide our Services, enforce these Terms of Service, comply with any laws, governmental request or with your authorization.
 
 You retain ownership of any intellectual property rights that you hold in the content you store in our services.
 

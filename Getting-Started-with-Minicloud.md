@@ -62,14 +62,14 @@ To access the virtual machine via SSH, if the associated IP is 10.3.W.XYZ, we'll
 
 So, in the above example, we would connect with:
 	
-	ssh ubuntu@oplab134.parqtec.unicamp.br -p 21023 -i demo-key.pem
+	ssh ubuntu@minicloud.parqtec.unicamp.br -p 21023 -i demo-key.pem
 
 For other OSs, change the username accordingly:
 
 
 Image(s)|Command
 --- | ---
-CentOS|`ssh centos@oplab134.parqtec.unicamp.br -p 2WXYZ -i your-key.pem`
-Debian|`ssh debian@oplab134.parqtec.unicamp.br -p 2WXYZ -i your-key.pem`
-Fedora|`ssh fedora@oplab134.parqtec.unicamp.br -p 2WXYZ -i your-key.pem`
-Ubuntu|`ssh ubuntu@oplab134.parqtec.unicamp.br -p 2WXYZ -i your-key.pem`
+CentOS|`ssh centos@minicloud.parqtec.unicamp.br -p 2WXYZ -i your-key.pem`
+Debian|`ssh debian@minicloud.parqtec.unicamp.br -p 2WXYZ -i your-key.pem`
+Fedora|`ssh fedora@minicloud.parqtec.unicamp.br -p 2WXYZ -i your-key.pem`
+Ubuntu|`ssh ubuntu@minicloud.parqtec.unicamp.br -p 2WXYZ -i your-key.pem`

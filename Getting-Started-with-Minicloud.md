@@ -1,14 +1,14 @@
-In this tutorial you'll learn all the basic steps to sucessfully create and login into a virtual machine in your minicloud account.
+In this tutorial, you'll learn all the basic steps to successfully create and login into a virtual machine in your Minicloud account.
 
 # 0. Overview
 
-The first visible screen of our dashboard is the Overview. It shows all the relevant information of our project. The **Instances** tab shows our project's virtual machines. **Images** tab shows the available images to be used and **Access & Security** has project's security groups, public keys and firewall rules. Feel free to explore the remaining tabs.
+The first visible screen of our dashboard is the Overview. It shows all the relevant information about our project. The **Instances** tab shows our project's virtual machines. **Images** tab shows the available images to be used and **Access & Security** has project's security groups, public keys and firewall rules. Feel free to explore the remaining tabs.
 
 <img src="https://raw.githubusercontent.com/Unicamp-OpenPower/minicloud/master/wiki/Getting-Started-with-Minicloud/overview.png" width="70%"/>
 
 # 1. Setting up Access & Security
 
-First thing we have to do is adding our public key to our project. That way, when a virtual machine is created, our public key will be automatically added to it's authorized keys and we'll be able to login. It's a very simple process. In **Access & Security** tab, click on **Key Pairs**. You'll have two options: Import a key pair or create one.
+The first thing we have to do is adding our public key to our project. That way, when a virtual machine is created, our public key will be automatically added to it's authorized keys and we'll be able to log in. It's a very simple process. In **Access & Security** tab, click on **Key Pairs**. You'll have two options: Import a key pair or create one.
 
 ## 1.1. Creating a Key Pair
 
@@ -30,7 +30,7 @@ Since is not possible to select multiple keys for a VM, you can add as many keys
 
 # 2. Creating an Instance
 
-Go to **Compute** and click on **Images** tab. Pick a image by clicking in it's respective **Launch a instance** button. In **Flavor** you can specify which kind of machine you want and in **Instance Count** you can specify the number of instances you want to create. In this example, we'll create one **m1.tiny** Ubuntu machine.  
+Go to **Compute** and click on **Images** tab. Pick an image by clicking on its respective **Launch an instance** button. In **Flavor** you can specify which kind of machine you want and in **Instance Count** you can specify the number of instances you want to create. In this example, we'll create one **m1.tiny** Ubuntu machine.  
 
 <img src="https://raw.githubusercontent.com/Unicamp-OpenPower/minicloud/master/wiki/Getting-Started-with-Minicloud/launch-instance.png" width="70%"/>
 
@@ -46,7 +46,7 @@ Now drop to **Selected Networks** box all networks that you want your instance t
 
 # 3. Accessing our virtual machine
 
-In **Instances** you'll see that now our instance shows up. In **Actions**, click on the dropdown menu and select **Associate Floating IP**.
+In **Instances** you'll see that now our instance shows up. In **Actions**, click on the drop-down menu and select **Associate Floating IP**.
 
 <img src="https://raw.githubusercontent.com/Unicamp-OpenPower/minicloud/master/wiki/Getting-Started-with-Minicloud/floating-ip.png" width="70%"/>
 
@@ -72,4 +72,5 @@ Image(s)|Command
 CentOS|`ssh centos@minicloud.parqtec.unicamp.br -p 2WXYZ -i your-key.pem`
 Debian|`ssh debian@minicloud.parqtec.unicamp.br -p 2WXYZ -i your-key.pem`
 Fedora|`ssh fedora@minicloud.parqtec.unicamp.br -p 2WXYZ -i your-key.pem`
+openSUSE|`ssh opensuse@minicloud.parqtec.unicamp.br -p 2WXYZ -i your-key.pem`
 Ubuntu|`ssh ubuntu@minicloud.parqtec.unicamp.br -p 2WXYZ -i your-key.pem`

@@ -30,47 +30,51 @@ Since is not possible to select multiple keys for a VM, you can add as many keys
 
 # 2. Creating an Instance
 
-Go to **Compute** and click on **Images** tab. Pick an image by clicking on its respective **Launch an instance** button. In **Flavor** you can specify which kind of machine you want and in **Instance Count** you can specify the number of instances you want to create. In this example, we'll create one **m1.tiny** Ubuntu machine.  
+Go to **Compute** and click on **Images** tab. Pick an image by clicking on its respective **Launch an instance** button. In **Instance Count** you can specify the number of instances you want to create. In this example, we'll create one.  
 
-<img src="https://raw.githubusercontent.com/Unicamp-OpenPower/minicloud/master/wiki/Getting-Started-with-Minicloud/launch-instance.png" width="70%"/>
+<img src="https://user-images.githubusercontent.com/18224386/55284175-b1a9f600-5347-11e9-8500-93d34feff95b.png" width="70%"/>
 
-In **Access & Security** tab we select which key pair will have access to the instance we're creating and select the **default** group. After selecting your key pair, go to **Networking** tab.
+In **Flavor** you can specify which kind of machine you want:
 
-<img src="https://raw.githubusercontent.com/Unicamp-OpenPower/minicloud/master/wiki/Getting-Started-with-Minicloud/launch-instance-key.png" width="70%"/>
+<img src="https://user-images.githubusercontent.com/18224386/55284177-b4a4e680-5347-11e9-9aa4-6db2101b8170.png" width="70%"/>
 
-Now drop to **Selected Networks** box all networks that you want your instance to be part of. Since we've created only one network, it'll be selected automatically.
+Select which operational system you want, we will choose **Ubuntu 18.04**.
 
-<img src="https://raw.githubusercontent.com/Unicamp-OpenPower/minicloud/master/wiki/Getting-Started-with-Minicloud/launch-instance-network.png" width="70%"/>
+<img src="https://user-images.githubusercontent.com/18224386/55284173-ad7dd880-5347-11e9-8850-0e76e93631d1.png" width="70%"/>
 
-**Post-Creation** and **Advanced Options** tabs are optional.
+In **Key Pair** tab we select which key pair will have access to the instance we're creating. After selecting your key pair, go to **Networking** tab.
+
+<img src="https://user-images.githubusercontent.com/18224386/55284178-b8386d80-5347-11e9-8a69-3ffc88d67975.png" width="70%"/>
+
+Now drop to **Networks** box all networks that you want your instance to be part of. Since we've created only one network, it'll be selected automatically.
+
+<img src="https://user-images.githubusercontent.com/18224386/55284179-bc648b00-5347-11e9-8a2a-4580452dfb92.png" width="70%"/>
+
+The rest of the tabs are optional.
 
 # 3. Accessing our virtual machine
 
-In **Instances** you'll see that now our instance shows up. In **Actions**, click on the drop-down menu and select **Associate Floating IP**.
-
-<img src="https://raw.githubusercontent.com/Unicamp-OpenPower/minicloud/master/wiki/Getting-Started-with-Minicloud/floating-ip.png" width="70%"/>
-
 The associated IP address will be shown.
 
-<img src="https://raw.githubusercontent.com/Unicamp-OpenPower/minicloud/master/wiki/Getting-Started-with-Minicloud/result.png" width="70%"/>
+<img src="https://user-images.githubusercontent.com/18224386/55284181-bf5f7b80-5347-11e9-9cdf-a37e1a99638c.png" width="70%"/>
 
-To access the virtual machine via SSH, if the associated IP is 10.3.W.XYZ, we'll use the port 2WXYZ.
+To access the virtual machine via SSH, if the associated IP is 10.8.QW.XYZ, we'll use the port QWXYZ.
 
-<img src="https://raw.githubusercontent.com/Unicamp-OpenPower/minicloud/master/wiki/Getting-Started-with-Minicloud/ip-to-port.png" width="25%"/>
+<img src="https://user-images.githubusercontent.com/18224386/55284172-ab1b7e80-5347-11e9-927f-5dc61f629d00.png" width="30%"/>
 
 **After associating an IP, wait 5 minutes before connecting via SSH**
 
 So, in the above example, we would connect with:
 	
-	ssh ubuntu@minicloud.parqtec.unicamp.br -p 21023 -i demo-key.pem
+	ssh ubuntu@minicloud.parqtec.unicamp.br -p 40043 -i your-key.pem
 
 For other OSs, change the username accordingly:
 
 
 Image(s)|Command
 --- | ---
-CentOS|`ssh centos@minicloud.parqtec.unicamp.br -p 2WXYZ -i your-key.pem`
-Debian|`ssh debian@minicloud.parqtec.unicamp.br -p 2WXYZ -i your-key.pem`
-Fedora|`ssh fedora@minicloud.parqtec.unicamp.br -p 2WXYZ -i your-key.pem`
-openSUSE|`ssh opensuse@minicloud.parqtec.unicamp.br -p 2WXYZ -i your-key.pem`
-Ubuntu|`ssh ubuntu@minicloud.parqtec.unicamp.br -p 2WXYZ -i your-key.pem`
+CentOS|`ssh centos@minicloud.parqtec.unicamp.br -p QWXYZ -i your-key.pem`
+Debian|`ssh debian@minicloud.parqtec.unicamp.br -p QWXYZ -i your-key.pem`
+Fedora|`ssh fedora@minicloud.parqtec.unicamp.br -p QWXYZ -i your-key.pem`
+openSUSE|`ssh opensuse@minicloud.parqtec.unicamp.br -p QWXYZ -i your-key.pem`
+Ubuntu|`ssh ubuntu@minicloud.parqtec.unicamp.br -p QWXYZ -i your-key.pem`

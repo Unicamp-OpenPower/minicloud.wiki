@@ -56,7 +56,7 @@ The rest of the tabs are optional.
 
 The associated IP address will be shown.
 
-<img src="https://user-images.githubusercontent.com/18224386/55284181-bf5f7b80-5347-11e9-9cdf-a37e1a99638c.png" width="70%"/>
+<img src="https://user-images.githubusercontent.com/18224386/55284181-bf5f7b80-5347-11e9-9cdf-a37e1a99638c.png" width="90%"/>
 
 To access the virtual machine via SSH, if the associated IP is 10.8.QW.XYZ, we'll use the port QWXYZ.
 

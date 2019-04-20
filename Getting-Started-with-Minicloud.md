@@ -52,7 +52,25 @@ Now drop to **Networks** box all networks that you want your instance to be part
 
 The rest of the tabs are optional.
 
-# 3. Accessing our virtual machine
+# 3. Adding ssh rule
+
+Go to **Network**, **Security Groups** and then **Manage Rules**.
+
+<img src="https://raw.githubusercontent.com/Unicamp-OpenPower/minicloud/master/wiki/Getting-Started-with-Minicloud/security-groups.png" width="70%"/>
+
+Click on **Add Rule**.
+
+<img src="https://raw.githubusercontent.com/Unicamp-OpenPower/minicloud/master/wiki/Getting-Started-with-Minicloud/add-new-rule.png" width="70%"/>
+
+Select **Custom TCP Rule**, and then **SSH**.
+
+<img src="https://raw.githubusercontent.com/Unicamp-OpenPower/minicloud/master/wiki/Getting-Started-with-Minicloud/rule-options.png" width="70%"/>
+
+Now click on **Add**.
+
+<img src="https://raw.githubusercontent.com/Unicamp-OpenPower/minicloud/master/wiki/Getting-Started-with-Minicloud/new-rule-dashboard.png" width="70%"/>
+
+# 4. Accessing our virtual machine
 
 The associated IP address will be shown.
 

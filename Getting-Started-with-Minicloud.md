@@ -30,7 +30,7 @@ Since is not possible to select multiple keys for a VM, you can add as many keys
 
 # 2. Creating an Instance
 
-Go to **Compute** and click on **Images** tab. Pick an image by clicking on its respective **Launch an instance** button. In **Instance Count** you can specify the number of instances you want to create. In this example, we'll create one.  
+Go to **Compute** and click on **Images** tab. Pick an image by clicking on its respective **Launch** button. In **Count** you can specify the number of instances you want to create. In this example, we'll create one.  
 
 <img src="https://user-images.githubusercontent.com/18224386/55284175-b1a9f600-5347-11e9-8500-93d34feff95b.png" width="70%"/>
 
